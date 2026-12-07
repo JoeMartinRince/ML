@@ -26,7 +26,7 @@ pip install -r requirements.txt
 Run a script from the extracted folder, for example:
 
 ```bash
-python Experiment-01-Linear-Regression/experiment_01.py
+python exp1.py
 ```
 
 ## Dataset notes
