@@ -1,6 +1,6 @@
 # Machine Learning Lab – 10 Experiments
 
-Ten concise Python practicals covering regression, classification, clustering, neural networks and ensemble learning.
+Ten concise Jupyter notebooks covering regression, classification, clustering, neural networks and ensemble learning.
 
 | No. | Experiment | Main concepts |
 |---|---|---|
@@ -23,10 +23,10 @@ Use Python 3.10 or later:
 pip install -r requirements.txt
 ```
 
-Run a script from the extracted folder, for example:
+Open a notebook from the extracted folder, for example:
 
 ```bash
-python exp1.py
+jupyter notebook exp1.ipynb
 ```
 
 ## Dataset notes
